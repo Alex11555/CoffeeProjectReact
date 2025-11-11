@@ -10,6 +10,6 @@ Ready for rapid development with HMR and a scalable structure for future feature
 - **React** – for a reactive, component-based UI  
 - **TypeScript** – for type safety and more predictable code  
 - **Vite** – fast bundler optimized for development  
-- **Tailwind CSS / NativeWind** *(optional)* – for quick and responsive styling  
+- **Tailwind CSS / NativeWind** – for quick and responsive styling  
 
 ---
